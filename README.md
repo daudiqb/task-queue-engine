@@ -1,14 +1,12 @@
 # Task Queue Engine
 
-A concurrent task queue server written in C++.
+A task queue in C++17. Work in progress.
 
-Supports priority scheduling, a multi-threaded worker pool, TCP socket job submission, and write-ahead logging for crash recovery.
+## Done
+- Job type with a priority
+- Queue that returns the highest-priority job first
 
-## Status
-Under active development.
-
-## Tech
-- C++17
-- POSIX threads (std::thread, std::mutex)
-- TCP sockets
-- Write-ahead logging
+## Next
+- Worker threads that run jobs at the same time
+- Submitting jobs over TCP
+- Write-ahead log so jobs survive a crash
